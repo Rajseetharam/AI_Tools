@@ -1,0 +1,119 @@
+Text: Tools for genrating Text
+
+1.Humanize AI Text:Aims to convert generated text into more natural, human-like writing — helpful for readability and style.
+
+
+2. Google Gemini
+
+Similar to ChatGPT.
+
+Good for writing, reasoning, and web-connected responses.
+
+3. Microsoft Copilot
+
+Integrated with Windows & Microsoft 365.
+
+Writes documents, emails, Excel formulas, and PowerPoint content.
+
+4. Claude (Anthropic)
+
+Strong in long-text writing, analysis, and clear explanations.
+
+5. Jasper AI
+
+Focused on marketing content.
+
+Helps create blogs, ads, social media posts.
+
+6. Writesonic
+
+AI writing for content creators, blogs, ads, SEO.
+
+7. Copy.ai
+
+AI tool for business writing, marketing, and sales content.
+
+8. Notion AI
+
+Integrated inside Notion workspace.
+
+Helps write notes, summaries, project documentation.
+
+9. GrammarlyGO
+
+Uses AI to rewrite, expand, or improve text.
+
+10. QuillBot
+
+------------------------------------
+Images: Tools for genrating Images
+
+1)Adobe Firefly — A creative-industry tool from Adobe that can generate images (and videos) from text prompts and offers integration with other Adobe apps. 
+Wikipedia
+
+
+2)Stable Diffusion — Open-source model widely used for text-to-image generation. It’s popular for its flexibility and because developers can run and tweak it themselves. 
+Blog - WebCrowd.co.in
+
+3)GainForge
+
+4)Midjourney — Known for creative, stylized, artistic outputs; used by many designers, artists, and content creators. 
+ACTE Technologies
+
+5)DALL·E 3 (by OpenAI) — Generates images from textual descriptions. Great for conceptual art, illustrations, idea visualization. 
+Geocities
+
+
+6)Artbreeder — Lets you “breed” or mix different images/traits — useful for character design, evolving images, or exploring variations. 
+ACTE Technologies
+
+7)DeepAI (Image Generation) — Provides an easy-to-use platform/API to generate images from text prompts or apply AI-driven transformations/filters. 
+ACTE Technologies
+
+8) Canva AI Image Generator
+
+9) Ideogram
+
+Excellent for text inside images (posters, logos).
+
+10) Playground AI
+----------------------------------------------------------------------------------
+
+Audio:Tools for genrating Audio
+
+1)ElevenLabs — Highly realistic AI speech synthesis / voice-cloning, used for voice-overs, narration, TTS and more. 
+DevOps School
+
+
+2)Play.ht — Converts text into natural-sounding speech with multiple voices and languages, great for podcasts or content narration. 
+Generative AI Masters
+
+
+3)Typecast — AI voice generator that lets you create expressive, emotional speech from text (useful for videos, avatars, voice-overs). 
+Wikipedia
+
+4)Murf AI — Voice-generation tool offering studio-quality synthetic voice for presentations, videos or voice-overs
+
+5)Suno — Generates full songs (vocals + instrumentation) from simple text prompts. Good for creating new music quickly. 
+Kumar Gauraw
+
+
+6)Udio — AI music generator: from genre/style/lyrics prompts you get songs; has realistic vocals and is oriented toward creators without deep musical knowledge. 
+Wikipedia
+
+
+7)AIVA — Useful for composing background music — cinematic, classical, ambient, etc. Often used for videos, games, ads when you want royalty-free music. 
+INSIDEA
+
+
+8)Soundraw — Lets you generate instrumental music (background music, loops) tailored to mood/genre/duration — handy for video creators, social media, ads. 
+Generative AI Masters
+
+
+9)Stable Audio (and other open-source / research-level models and toolkits) — For advanced users/experiments: there are models aiming at generating audio or sound effects, or enabling custom workflows for speech/music generation.
+
+
+
+10)Amphion — Open-source toolkit that supports text-to-speech, text-to-audio, singing-voice generation / conversion — useful if you want a flexible framework for audio projects or experiments. 
+
+ 
